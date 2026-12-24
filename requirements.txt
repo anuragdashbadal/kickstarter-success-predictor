@@ -1,0 +1,7 @@
+pandas
+numpy
+openpyxl
+joblib
+scikit-learn>=1.2
+streamlit
+plotly>=5.18
